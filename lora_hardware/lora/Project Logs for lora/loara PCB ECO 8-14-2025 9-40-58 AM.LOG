@@ -1,0 +1,7 @@
+Add Component: Footprint Not Found L0805
+Add Pin To Net: Unknown Pin: Pin L1-1
+Add Pin To Net: Unknown Pin: Pin L1-2
+Added Member To Class: ClassName=KeyPad Member=Component C21 3.3UF
+Added Member To Class: ClassName=KeyPad Member=Component IC2 MM74C922N
+Add Class Member: Failed to add class member : Component L1 Inductor SMD NC 0805
+Added Member To Class: ClassName=KeyPad Member=Component R13 DNP

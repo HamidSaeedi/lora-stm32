@@ -1,0 +1,3 @@
+../Core/Src/lcd_driver.c:3:6:lcd_puts	1
+../Core/Src/lcd_driver.c:9:6:lcd_gotoxy	1
+../Core/Src/lcd_driver.c:14:6:lcd_clear	1

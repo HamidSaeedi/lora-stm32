@@ -1,0 +1,470 @@
+Removed Pin From Net: NetName=C1 Pin=NRST2-2
+Removed Pin From Net: NetName=C2 Pin=NRST3-2
+Removed Pin From Net: NetName=C3 Pin=NRST4-2
+Removed Pin From Net: NetName=C4 Pin=NRST5-2
+Removed Pin From Net: NetName=C1 Pin=NRST6-2
+Removed Pin From Net: NetName=C2 Pin=NRST7-2
+Removed Pin From Net: NetName=C3 Pin=NRST8-2
+Removed Pin From Net: NetName=C4 Pin=NRST9-2
+Removed Pin From Net: NetName=C1 Pin=NRST10-2
+Removed Pin From Net: NetName=C2 Pin=NRST11-2
+Removed Pin From Net: NetName=C3 Pin=NRST12-2
+Removed Pin From Net: NetName=C4 Pin=NRST13-2
+Removed Pin From Net: NetName=C1 Pin=NRST14-2
+Removed Pin From Net: NetName=C2 Pin=NRST15-2
+Removed Pin From Net: NetName=C3 Pin=NRST16-2
+Removed Pin From Net: NetName=C4 Pin=NRST17-2
+Removed Member From Class: ClassName=KeyPad Member=IC?
+Removed Member From Class: ClassName=KeyPad Member=NRST2
+Removed Member From Class: ClassName=KeyPad Member=NRST3
+Removed Member From Class: ClassName=KeyPad Member=NRST4
+Removed Member From Class: ClassName=KeyPad Member=NRST5
+Removed Member From Class: ClassName=KeyPad Member=NRST6
+Removed Member From Class: ClassName=KeyPad Member=NRST7
+Removed Member From Class: ClassName=KeyPad Member=NRST8
+Removed Member From Class: ClassName=KeyPad Member=NRST9
+Removed Member From Class: ClassName=KeyPad Member=NRST10
+Removed Member From Class: ClassName=KeyPad Member=NRST11
+Removed Member From Class: ClassName=KeyPad Member=NRST12
+Removed Member From Class: ClassName=KeyPad Member=NRST13
+Removed Member From Class: ClassName=KeyPad Member=NRST14
+Removed Member From Class: ClassName=KeyPad Member=NRST15
+Removed Member From Class: ClassName=KeyPad Member=NRST16
+Removed Member From Class: ClassName=KeyPad Member=NRST17
+Removed Member From Class: ClassName=KeyPad Member=R?
+Change Component Designator: OldDesignator=C? NewDesignator=C19
+Change Component Designator: OldDesignator=C? NewDesignator=C20
+Change Component Designator: OldDesignator=C? NewDesignator=C21
+Change Component Designator: OldDesignator=IC2 NewDesignator=IC3
+Change Component Designator: OldDesignator=IC? NewDesignator=IC2
+Change Component Designator: OldDesignator=R13 NewDesignator=R15
+Change Component Designator: OldDesignator=R? NewDesignator=R13
+Change Component Designator: OldDesignator=R? NewDesignator=R14
+Change Component Designator: OldDesignator=testb NewDesignator=B1
+Added Component: Designator=B2(PB_OMRON_B3F-1000)
+Add component (AddParameter): Name = "Author"; Value = "CERN DEM JMW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Type"; Value = "Standard"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeight"; Value = "4.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "CreateDate"; Value = "10/23/2008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Family"; Value = "Push Button"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HelpURL"; Value = "\\cern.ch\dfs\Applications\Altium\Datasheets\PB_OMRON_B3F-1000.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "5/6/2009"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "OMRON"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounted"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "6x6mm Model, Horizontal, Flat Plunger Type (without Ground Terminal) Pushbutton Switch, OMRON B3F Series"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Description"; Value = "24VDC 50mA SPST-NO Tactile Push-Button Switch (h=4.5mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "PB_OMRON_B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pin Count"; Value = "4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PressFit"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Sense"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SMD"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Socket"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "None"; VariantName = "[No Variations]"
+Added Component: Designator=B3(PB_OMRON_B3F-1000)
+Add component (AddParameter): Name = "Author"; Value = "CERN DEM JMW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Type"; Value = "Standard"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeight"; Value = "4.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "CreateDate"; Value = "10/23/2008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Family"; Value = "Push Button"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HelpURL"; Value = "\\cern.ch\dfs\Applications\Altium\Datasheets\PB_OMRON_B3F-1000.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "5/6/2009"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "OMRON"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounted"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "6x6mm Model, Horizontal, Flat Plunger Type (without Ground Terminal) Pushbutton Switch, OMRON B3F Series"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Description"; Value = "24VDC 50mA SPST-NO Tactile Push-Button Switch (h=4.5mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "PB_OMRON_B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pin Count"; Value = "4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PressFit"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Sense"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SMD"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Socket"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "None"; VariantName = "[No Variations]"
+Added Component: Designator=B4(PB_OMRON_B3F-1000)
+Add component (AddParameter): Name = "Author"; Value = "CERN DEM JMW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Type"; Value = "Standard"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeight"; Value = "4.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "CreateDate"; Value = "10/23/2008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Family"; Value = "Push Button"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HelpURL"; Value = "\\cern.ch\dfs\Applications\Altium\Datasheets\PB_OMRON_B3F-1000.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "5/6/2009"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "OMRON"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounted"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "6x6mm Model, Horizontal, Flat Plunger Type (without Ground Terminal) Pushbutton Switch, OMRON B3F Series"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Description"; Value = "24VDC 50mA SPST-NO Tactile Push-Button Switch (h=4.5mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "PB_OMRON_B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pin Count"; Value = "4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PressFit"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Sense"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SMD"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Socket"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "None"; VariantName = "[No Variations]"
+Added Component: Designator=B5(PB_OMRON_B3F-1000)
+Add component (AddParameter): Name = "Author"; Value = "CERN DEM JMW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Type"; Value = "Standard"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeight"; Value = "4.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "CreateDate"; Value = "10/23/2008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Family"; Value = "Push Button"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HelpURL"; Value = "\\cern.ch\dfs\Applications\Altium\Datasheets\PB_OMRON_B3F-1000.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "5/6/2009"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "OMRON"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounted"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "6x6mm Model, Horizontal, Flat Plunger Type (without Ground Terminal) Pushbutton Switch, OMRON B3F Series"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Description"; Value = "24VDC 50mA SPST-NO Tactile Push-Button Switch (h=4.5mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "PB_OMRON_B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pin Count"; Value = "4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PressFit"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Sense"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SMD"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Socket"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "None"; VariantName = "[No Variations]"
+Added Component: Designator=B6(PB_OMRON_B3F-1000)
+Add component (AddParameter): Name = "Author"; Value = "CERN DEM JMW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Type"; Value = "Standard"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeight"; Value = "4.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "CreateDate"; Value = "10/23/2008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Family"; Value = "Push Button"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HelpURL"; Value = "\\cern.ch\dfs\Applications\Altium\Datasheets\PB_OMRON_B3F-1000.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "5/6/2009"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "OMRON"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounted"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "6x6mm Model, Horizontal, Flat Plunger Type (without Ground Terminal) Pushbutton Switch, OMRON B3F Series"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Description"; Value = "24VDC 50mA SPST-NO Tactile Push-Button Switch (h=4.5mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "PB_OMRON_B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pin Count"; Value = "4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PressFit"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Sense"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SMD"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Socket"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "None"; VariantName = "[No Variations]"
+Added Component: Designator=B7(PB_OMRON_B3F-1000)
+Add component (AddParameter): Name = "Author"; Value = "CERN DEM JMW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Type"; Value = "Standard"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeight"; Value = "4.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "CreateDate"; Value = "10/23/2008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Family"; Value = "Push Button"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HelpURL"; Value = "\\cern.ch\dfs\Applications\Altium\Datasheets\PB_OMRON_B3F-1000.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "5/6/2009"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "OMRON"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounted"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "6x6mm Model, Horizontal, Flat Plunger Type (without Ground Terminal) Pushbutton Switch, OMRON B3F Series"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Description"; Value = "24VDC 50mA SPST-NO Tactile Push-Button Switch (h=4.5mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "PB_OMRON_B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pin Count"; Value = "4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PressFit"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Sense"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SMD"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Socket"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "None"; VariantName = "[No Variations]"
+Added Component: Designator=B8(PB_OMRON_B3F-1000)
+Add component (AddParameter): Name = "Author"; Value = "CERN DEM JMW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Type"; Value = "Standard"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeight"; Value = "4.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "CreateDate"; Value = "10/23/2008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Family"; Value = "Push Button"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HelpURL"; Value = "\\cern.ch\dfs\Applications\Altium\Datasheets\PB_OMRON_B3F-1000.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "5/6/2009"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "OMRON"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounted"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "6x6mm Model, Horizontal, Flat Plunger Type (without Ground Terminal) Pushbutton Switch, OMRON B3F Series"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Description"; Value = "24VDC 50mA SPST-NO Tactile Push-Button Switch (h=4.5mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "PB_OMRON_B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pin Count"; Value = "4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PressFit"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Sense"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SMD"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Socket"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "None"; VariantName = "[No Variations]"
+Added Component: Designator=B9(PB_OMRON_B3F-1000)
+Add component (AddParameter): Name = "Author"; Value = "CERN DEM JMW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Type"; Value = "Standard"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeight"; Value = "4.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "CreateDate"; Value = "10/23/2008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Family"; Value = "Push Button"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HelpURL"; Value = "\\cern.ch\dfs\Applications\Altium\Datasheets\PB_OMRON_B3F-1000.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "5/6/2009"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "OMRON"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounted"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "6x6mm Model, Horizontal, Flat Plunger Type (without Ground Terminal) Pushbutton Switch, OMRON B3F Series"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Description"; Value = "24VDC 50mA SPST-NO Tactile Push-Button Switch (h=4.5mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "PB_OMRON_B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pin Count"; Value = "4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PressFit"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Sense"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SMD"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Socket"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "None"; VariantName = "[No Variations]"
+Added Component: Designator=B10(PB_OMRON_B3F-1000)
+Add component (AddParameter): Name = "Author"; Value = "CERN DEM JMW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Type"; Value = "Standard"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeight"; Value = "4.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "CreateDate"; Value = "10/23/2008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Family"; Value = "Push Button"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HelpURL"; Value = "\\cern.ch\dfs\Applications\Altium\Datasheets\PB_OMRON_B3F-1000.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "5/6/2009"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "OMRON"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounted"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "6x6mm Model, Horizontal, Flat Plunger Type (without Ground Terminal) Pushbutton Switch, OMRON B3F Series"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Description"; Value = "24VDC 50mA SPST-NO Tactile Push-Button Switch (h=4.5mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "PB_OMRON_B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pin Count"; Value = "4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PressFit"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Sense"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SMD"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Socket"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "None"; VariantName = "[No Variations]"
+Added Component: Designator=B11(PB_OMRON_B3F-1000)
+Add component (AddParameter): Name = "Author"; Value = "CERN DEM JMW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Type"; Value = "Standard"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeight"; Value = "4.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "CreateDate"; Value = "10/23/2008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Family"; Value = "Push Button"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HelpURL"; Value = "\\cern.ch\dfs\Applications\Altium\Datasheets\PB_OMRON_B3F-1000.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "5/6/2009"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "OMRON"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounted"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "6x6mm Model, Horizontal, Flat Plunger Type (without Ground Terminal) Pushbutton Switch, OMRON B3F Series"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Description"; Value = "24VDC 50mA SPST-NO Tactile Push-Button Switch (h=4.5mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "PB_OMRON_B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pin Count"; Value = "4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PressFit"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Sense"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SMD"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Socket"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "None"; VariantName = "[No Variations]"
+Added Component: Designator=B12(PB_OMRON_B3F-1000)
+Add component (AddParameter): Name = "Author"; Value = "CERN DEM JMW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Type"; Value = "Standard"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeight"; Value = "4.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "CreateDate"; Value = "10/23/2008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Family"; Value = "Push Button"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HelpURL"; Value = "\\cern.ch\dfs\Applications\Altium\Datasheets\PB_OMRON_B3F-1000.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "5/6/2009"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "OMRON"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounted"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "6x6mm Model, Horizontal, Flat Plunger Type (without Ground Terminal) Pushbutton Switch, OMRON B3F Series"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Description"; Value = "24VDC 50mA SPST-NO Tactile Push-Button Switch (h=4.5mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "PB_OMRON_B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pin Count"; Value = "4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PressFit"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Sense"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SMD"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Socket"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "None"; VariantName = "[No Variations]"
+Added Component: Designator=B13(PB_OMRON_B3F-1000)
+Add component (AddParameter): Name = "Author"; Value = "CERN DEM JMW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Type"; Value = "Standard"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeight"; Value = "4.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "CreateDate"; Value = "10/23/2008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Family"; Value = "Push Button"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HelpURL"; Value = "\\cern.ch\dfs\Applications\Altium\Datasheets\PB_OMRON_B3F-1000.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "5/6/2009"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "OMRON"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounted"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "6x6mm Model, Horizontal, Flat Plunger Type (without Ground Terminal) Pushbutton Switch, OMRON B3F Series"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Description"; Value = "24VDC 50mA SPST-NO Tactile Push-Button Switch (h=4.5mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "PB_OMRON_B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pin Count"; Value = "4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PressFit"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Sense"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SMD"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Socket"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "None"; VariantName = "[No Variations]"
+Added Component: Designator=B14(PB_OMRON_B3F-1000)
+Add component (AddParameter): Name = "Author"; Value = "CERN DEM JMW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Type"; Value = "Standard"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeight"; Value = "4.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "CreateDate"; Value = "10/23/2008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Family"; Value = "Push Button"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HelpURL"; Value = "\\cern.ch\dfs\Applications\Altium\Datasheets\PB_OMRON_B3F-1000.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "5/6/2009"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "OMRON"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounted"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "6x6mm Model, Horizontal, Flat Plunger Type (without Ground Terminal) Pushbutton Switch, OMRON B3F Series"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Description"; Value = "24VDC 50mA SPST-NO Tactile Push-Button Switch (h=4.5mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "PB_OMRON_B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pin Count"; Value = "4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PressFit"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Sense"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SMD"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Socket"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "None"; VariantName = "[No Variations]"
+Added Component: Designator=B15(PB_OMRON_B3F-1000)
+Add component (AddParameter): Name = "Author"; Value = "CERN DEM JMW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Type"; Value = "Standard"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeight"; Value = "4.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "CreateDate"; Value = "10/23/2008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Family"; Value = "Push Button"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HelpURL"; Value = "\\cern.ch\dfs\Applications\Altium\Datasheets\PB_OMRON_B3F-1000.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "5/6/2009"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "OMRON"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounted"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "6x6mm Model, Horizontal, Flat Plunger Type (without Ground Terminal) Pushbutton Switch, OMRON B3F Series"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Description"; Value = "24VDC 50mA SPST-NO Tactile Push-Button Switch (h=4.5mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "PB_OMRON_B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pin Count"; Value = "4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PressFit"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Sense"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SMD"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Socket"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "None"; VariantName = "[No Variations]"
+Added Component: Designator=B16(PB_OMRON_B3F-1000)
+Add component (AddParameter): Name = "Author"; Value = "CERN DEM JMW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Type"; Value = "Standard"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeight"; Value = "4.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "CreateDate"; Value = "10/23/2008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Family"; Value = "Push Button"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HelpURL"; Value = "\\cern.ch\dfs\Applications\Altium\Datasheets\PB_OMRON_B3F-1000.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "5/6/2009"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "OMRON"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounted"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "6x6mm Model, Horizontal, Flat Plunger Type (without Ground Terminal) Pushbutton Switch, OMRON B3F Series"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Description"; Value = "24VDC 50mA SPST-NO Tactile Push-Button Switch (h=4.5mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "PB_OMRON_B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pin Count"; Value = "4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PressFit"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Sense"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SMD"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Socket"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "None"; VariantName = "[No Variations]"
+Add Component: Footprint Not Found L0805
+Added Pin To Net: NetName=C1 Pin=B1-3
+Added Pin To Net: NetName=C1 Pin=B1-4
+Added Pin To Net: NetName=C2 Pin=B2-3
+Added Pin To Net: NetName=C2 Pin=B2-4
+Added Pin To Net: NetName=C3 Pin=B3-3
+Added Pin To Net: NetName=C3 Pin=B3-4
+Added Pin To Net: NetName=C4 Pin=B4-3
+Added Pin To Net: NetName=C4 Pin=B4-4
+Added Pin To Net: NetName=C1 Pin=B5-3
+Added Pin To Net: NetName=C1 Pin=B5-4
+Added Pin To Net: NetName=C2 Pin=B6-3
+Added Pin To Net: NetName=C2 Pin=B6-4
+Added Pin To Net: NetName=C3 Pin=B7-3
+Added Pin To Net: NetName=C3 Pin=B7-4
+Added Pin To Net: NetName=C4 Pin=B8-3
+Added Pin To Net: NetName=C4 Pin=B8-4
+Added Pin To Net: NetName=C1 Pin=B9-3
+Added Pin To Net: NetName=C1 Pin=B9-4
+Added Pin To Net: NetName=C2 Pin=B10-3
+Added Pin To Net: NetName=C2 Pin=B10-4
+Added Pin To Net: NetName=C3 Pin=B11-3
+Added Pin To Net: NetName=C3 Pin=B11-4
+Added Pin To Net: NetName=C4 Pin=B12-3
+Added Pin To Net: NetName=C4 Pin=B12-4
+Added Pin To Net: NetName=C1 Pin=B13-3
+Added Pin To Net: NetName=C1 Pin=B13-4
+Added Pin To Net: NetName=C2 Pin=B14-3
+Added Pin To Net: NetName=C2 Pin=B14-4
+Added Pin To Net: NetName=C3 Pin=B15-3
+Added Pin To Net: NetName=C3 Pin=B15-4
+Added Pin To Net: NetName=C4 Pin=B16-3
+Added Pin To Net: NetName=C4 Pin=B16-4
+Add Pin To Net: Unknown Pin: Pin L1-1
+Add Pin To Net: Unknown Pin: Pin L1-2
+Change Net Name : Old Net Name=NetC?_2 New Net Name=NetC20_2
+Change Net Name : Old Net Name=NetIC2_3 New Net Name=NetIC3_3
+Change Net Name : Old Net Name=NetIC2_6 New Net Name=NetIC3_6
+Change Net Name : Old Net Name=NetIC?_13 New Net Name=NetIC2_13
+Added Pin To Net: NetName=NetB1_1 Pin=B1-1
+Added Pin To Net: NetName=NetB1_1 Pin=B1-2
+Added Pin To Net: NetName=NetB1_1 Pin=D1-2
+Added Net: Name=NetB1_1
+Added Pin To Net: NetName=NetB2_1 Pin=B2-1
+Added Pin To Net: NetName=NetB2_1 Pin=B2-2
+Added Pin To Net: NetName=NetB2_1 Pin=D2-2
+Added Net: Name=NetB2_1
+Added Pin To Net: NetName=NetB3_1 Pin=B3-1
+Added Pin To Net: NetName=NetB3_1 Pin=B3-2
+Added Pin To Net: NetName=NetB3_1 Pin=D3-2
+Added Net: Name=NetB3_1
+Added Pin To Net: NetName=NetB4_1 Pin=B4-1
+Added Pin To Net: NetName=NetB4_1 Pin=B4-2
+Added Pin To Net: NetName=NetB4_1 Pin=D4-2
+Added Net: Name=NetB4_1
+Added Pin To Net: NetName=NetB5_1 Pin=B5-1
+Added Pin To Net: NetName=NetB5_1 Pin=B5-2
+Added Pin To Net: NetName=NetB5_1 Pin=D5-2
+Added Net: Name=NetB5_1
+Added Pin To Net: NetName=NetB6_1 Pin=B6-1
+Added Pin To Net: NetName=NetB6_1 Pin=B6-2
+Added Pin To Net: NetName=NetB6_1 Pin=D6-2
+Added Net: Name=NetB6_1
+Added Pin To Net: NetName=NetB7_1 Pin=B7-1
+Added Pin To Net: NetName=NetB7_1 Pin=B7-2
+Added Pin To Net: NetName=NetB7_1 Pin=D7-2
+Added Net: Name=NetB7_1
+Added Pin To Net: NetName=NetB8_1 Pin=B8-1
+Added Pin To Net: NetName=NetB8_1 Pin=B8-2
+Added Pin To Net: NetName=NetB8_1 Pin=D8-2
+Added Net: Name=NetB8_1
+Added Pin To Net: NetName=NetB9_1 Pin=B9-1
+Added Pin To Net: NetName=NetB9_1 Pin=B9-2
+Added Pin To Net: NetName=NetB9_1 Pin=D9-2
+Added Net: Name=NetB9_1
+Added Pin To Net: NetName=NetB10_1 Pin=B10-1
+Added Pin To Net: NetName=NetB10_1 Pin=B10-2
+Added Pin To Net: NetName=NetB10_1 Pin=D10-2
+Added Net: Name=NetB10_1
+Added Pin To Net: NetName=NetB11_1 Pin=B11-1
+Added Pin To Net: NetName=NetB11_1 Pin=B11-2
+Added Pin To Net: NetName=NetB11_1 Pin=D11-2
+Added Net: Name=NetB11_1
+Added Pin To Net: NetName=NetB12_1 Pin=B12-1
+Added Pin To Net: NetName=NetB12_1 Pin=B12-2
+Added Pin To Net: NetName=NetB12_1 Pin=D12-2
+Added Net: Name=NetB12_1
+Added Pin To Net: NetName=NetB13_1 Pin=B13-1
+Added Pin To Net: NetName=NetB13_1 Pin=B13-2
+Added Pin To Net: NetName=NetB13_1 Pin=D13-2
+Added Net: Name=NetB13_1
+Added Pin To Net: NetName=NetB14_1 Pin=B14-1
+Added Pin To Net: NetName=NetB14_1 Pin=B14-2
+Added Pin To Net: NetName=NetB14_1 Pin=D14-2
+Added Net: Name=NetB14_1
+Added Pin To Net: NetName=NetB15_1 Pin=B15-1
+Added Pin To Net: NetName=NetB15_1 Pin=B15-2
+Added Pin To Net: NetName=NetB15_1 Pin=D15-2
+Added Net: Name=NetB15_1
+Added Pin To Net: NetName=NetB16_1 Pin=B16-1
+Added Pin To Net: NetName=NetB16_1 Pin=B16-2
+Added Pin To Net: NetName=NetB16_1 Pin=D16-2
+Added Net: Name=NetB16_1
+Added Pin To Net: NetName=NetC21_2 Pin=C21-2
+Added Pin To Net: NetName=NetC21_2 Pin=IC2-6
+Added Net: Name=NetC21_2
+Added Member To Class: ClassName=KeyPad Member=Component B2 Push Button
+Added Member To Class: ClassName=KeyPad Member=Component B3 Push Button
+Added Member To Class: ClassName=KeyPad Member=Component B4 Push Button
+Added Member To Class: ClassName=KeyPad Member=Component B5 Push Button
+Added Member To Class: ClassName=KeyPad Member=Component B6 Push Button
+Added Member To Class: ClassName=KeyPad Member=Component B7 Push Button
+Added Member To Class: ClassName=KeyPad Member=Component B8 Push Button
+Added Member To Class: ClassName=KeyPad Member=Component B9 Push Button
+Added Member To Class: ClassName=KeyPad Member=Component B10 Push Button
+Added Member To Class: ClassName=KeyPad Member=Component B11 Push Button
+Added Member To Class: ClassName=KeyPad Member=Component B12 Push Button
+Added Member To Class: ClassName=KeyPad Member=Component B13 Push Button
+Added Member To Class: ClassName=KeyPad Member=Component B14 Push Button
+Added Member To Class: ClassName=KeyPad Member=Component B15 Push Button
+Added Member To Class: ClassName=KeyPad Member=Component B16 Push Button
+Added Member To Class: ClassName=KeyPad Member=Component C19 100nF
+Added Member To Class: ClassName=KeyPad Member=Component C20 330nF
+Added Member To Class: ClassName=KeyPad Member=Component IC3 74LVC00APW,112
+Add Class Member: Failed to add class member : Component L1 Inductor SMD NC 0805
+Added Member To Class: ClassName=KeyPad Member=Component R14 10K
+Added Member To Class: ClassName=KeyPad Member=Component R15 10k

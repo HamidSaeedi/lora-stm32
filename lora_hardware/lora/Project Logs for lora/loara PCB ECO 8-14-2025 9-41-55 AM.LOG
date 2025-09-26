@@ -1,0 +1,14 @@
+Added Component: Designator=L1(L0805)
+Add component (AddParameter): Name = "Category"; Value = "inductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current"; Value = "200mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "IPN"; Value = "1030"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Type"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10uH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+3V3 Pin=L1-1
+Added Pin To Net: NetName=NetC10_2 Pin=L1-2
+Added Member To Class: ClassName=KeyPad Member=Component IC2 MM74C922N
+Added Member To Class: ClassName=MCU Member=Component L1 Inductor SMD NC 0805
+Added Member To Class: ClassName=KeyPad Member=Component R13 DNP

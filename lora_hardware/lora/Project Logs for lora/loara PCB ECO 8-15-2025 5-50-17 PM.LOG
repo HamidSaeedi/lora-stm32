@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=GND Pin=BAT1-N1
+Removed Pin From Net: NetName=GND Pin=BAT1-N2
+Removed Pin From Net: NetName=+BAT Pin=BAT1-P1
+Removed Pin From Net: NetName=+BAT Pin=BAT1-P2
+Change Component Footprint: Designator=BAT1 Old Footprint=BAT_1048P New Footprint=JST_B2B-XH-A(LF)(SN)
+Change Component Comment : Designator=BAT1 Old Comment=1048P New Comment=Header 2

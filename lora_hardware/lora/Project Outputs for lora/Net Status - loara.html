@@ -1,0 +1,674 @@
+<html>
+<head>
+<META http-equiv="Content-Type" content="text/html">
+<style type="text/css">
+		h1, h2, h3, h4, h5, h6 { 
+			font-family : segoe ui;
+			color : black;
+			background-color : #EDE7D9;
+			padding: 0.3em;
+		}
+
+		h1 {
+			font-size: 1.2em;
+		}		
+
+		h2 {
+			font-size: 1.2em;
+		}
+
+		body { 
+			font-family : segoe ui;
+		}
+
+		td, th {  
+			padding: 0.5em;
+			text-align : left;
+		}
+		th { 
+			background-color : #EEEEEE;
+		
+		}
+		th.column1, td.column1 { 
+			width : 50%; 
+		}
+
+        th.column2, td.column2 {
+            width : 25%;
+        }
+
+		table { 
+			width : 100%; 
+            font-size: 0.9em;
+		}
+		.front_matter, .front_matter_column1, .front_matter_column2, .front_matter_column3
+		{
+			left : 0;
+			top : 0;
+			padding: 0em;
+			padding-top : 0.1em;
+			border : 0px solid black;
+			width : 100%;
+			vertical-align: top;
+			text-align: left;
+		}
+
+		.front_matter_column1 {
+			width : 5em;
+			font-weight: bold;
+		}
+
+		.front_matter_column2 {
+			width: 0.1em;
+		}
+
+		.front_matter_column3 {
+			width : auto;
+		}
+
+		.total_column1, .total_column {
+			font-weight : bold;
+		}
+		.total_column1 {
+			text-align : left;
+		}
+		.warning, .error { 
+			color : red;
+			font-weight : bold;
+		}	
+		tr.onmouseout_odd { 
+			background-color : #white;
+		}
+		tr.onmouseout_even { 
+			background-color : #FAFAFA;
+		}
+		tr.onmouseover_odd, tr.onmouseover_even { 
+			background-color : #EEEEEE;
+		} 
+		a:link, a:visited, .q a:link,.q a:active,.q {
+			color: #21489e; 
+		}
+		a:link.callback, a:visited.callback { 
+			color: #21489e;
+		}
+		a:link.customize, a:visited.customize {
+			color: #C0C0C0;
+			position: absolute; 
+			right: 10px;
+		}	
+		p.contents_level1 {
+			font-weight : bold;
+			font-size : 110%;
+			margin : 0.5em;
+		}
+		p.contents_level2 {
+			position : relative;
+			left : 20px;
+			margin : 0.5em;
+		}
+	</style><script type="text/javascript">
+		function coordToMils(coord) {
+			var number = coord / 10000;
+			
+			if (number != number.toFixed(3))
+				number = number.toFixed(3);
+			
+			return number + 'mil'
+		}
+
+		function coordToMM(coord) {
+			var number = 0.0254 * coord / 10000;
+			
+			if (number != number.toFixed(4))
+				number = number.toFixed(4);
+			
+			return number + 'mm'
+		}
+	
+		function convertCoord(coordNode, units) {
+			for (var i = 0; i < coordNode.childNodes.length; i++) {
+				coordNode.removeChild(coordNode.childNodes[i]);		
+			}
+
+			var coord = coordNode.getAttribute('value');
+			if (coord != null) {
+				if (units == 'mm') {	
+					textNode = document.createTextNode(coordToMM(coord));
+					coordNode.appendChild(textNode);
+				} else if (units == 'mil') {
+					textNode = document.createTextNode(coordToMils(coord));		
+					coordNode.appendChild(textNode);	
+				}
+			}
+		}
+	
+		function convertUnits(unitNode, units) {
+			for (var i = 0; i < unitNode.childNodes.length; i++) {
+				unitNode.removeChild(unitNode.childNodes[i]);		
+			}
+		
+			textNode = document.createTextNode(units); 
+			unitNode.appendChild(textNode);
+		}
+	
+		function changeUnits(radio_input, units) {
+			if (radio_input.checked) {
+			
+				var elements = document.getElementsByName('coordinate');
+				if (elements) {
+					for (var i = 0; i < elements.length; i++) {
+						convertCoord(elements[i], units);
+					}
+				}
+	
+				var elements = document.getElementsByName('units');
+				if (elements) {
+					for (var i = 0; i < elements.length; i++) {
+						convertUnits(elements[i], units);
+					}
+				}
+			}
+		}	
+	</script><title>Net Status Report</title>
+</head>
+<body onload="document.getElementById('radio_mm').click()"><img ALT="Altium" src="
+			file://C:\Users\Public\Documents\Altium\AD25\Templates\AD_logo.png
+		"><a href="dxpprocess://Client:SetupPreferences?Server=PCB|PageName=Reports" class="customize"><acronym title="dxpprocess://Client:SetupPreferences?Server=PCB|PageName=Reports">customize</acronym></a><h1>Net Status Report</h1>
+<table class="front_matter">
+<tr class="front_matter">
+<td class="front_matter_column1">Date:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">8/15/2025</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Time:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">12:50:03 PM</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Elapsed Time:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">00:00:00</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Filename:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3"><a href="file:///B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc" class="file"><acronym title="B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc">B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc</acronym></a></td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Units:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">
+<form><input type="radio" name="radio_units" id="radio_mm" onclick="changeUnits(this, 'mm')">mm<input type="radio" name="radio_units" id="radio_mil" onclick="changeUnits(this, 'mil')">mils</form>
+</td>
+</tr>
+</table><a name="ID0BX2HMJ2Q0Q4NEH5QRYIKQCMMFJFSEWYVKMGCJPXN14X05GWFR3F"><table>
+<tr>
+<th class="column1">Nets</th>
+<th class="column2">Layer</th>
+<th class="column3">Length</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32665.118mil|Location2.X=34936.559mil|Location1.Y=26759.78mil|Location2.Y=30215.827mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32665.118mil|Location2.X=34936.559mil|Location1.Y=26759.78mil|Location2.Y=30215.827mil|Absolute=True">+3V3</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="0">0mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33464.252mil|Location2.X=34513.937mil|Location1.Y=26642.22mil|Location2.Y=27040.22mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33464.252mil|Location2.X=34513.937mil|Location1.Y=26642.22mil|Location2.Y=27040.22mil|Absolute=True">+5V</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="0">0mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32786.063mil|Location2.X=33842.248mil|Location1.Y=26617.457mil|Location2.Y=26941.205mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32786.063mil|Location2.X=33842.248mil|Location1.Y=26617.457mil|Location2.Y=26941.205mil|Absolute=True">+BAT</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="0">0mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32638.622mil|Location2.X=34178.937mil|Location1.Y=27825.039mil|Location2.Y=29105.378mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32638.622mil|Location2.X=34178.937mil|Location1.Y=27825.039mil|Location2.Y=29105.378mil|Absolute=True">A</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="26558190">67.4578mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32651.496mil|Location2.X=34191.811mil|Location1.Y=27925.039mil|Location2.Y=29125.063mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32651.496mil|Location2.X=34191.811mil|Location1.Y=27925.039mil|Location2.Y=29125.063mil|Absolute=True">B</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="25706990">65.2958mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33738.441mil|Location2.X=33801.559mil|Location1.Y=29317.87mil|Location2.Y=29506.362mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33738.441mil|Location2.X=33801.559mil|Location1.Y=29317.87mil|Location2.Y=29506.362mil|Absolute=True">BOOT0</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="1304333">3.313mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32664.37mil|Location2.X=34204.685mil|Location1.Y=28025.039mil|Location2.Y=29144.748mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32664.37mil|Location2.X=34204.685mil|Location1.Y=28025.039mil|Location2.Y=29144.748mil|Absolute=True">C</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="24912661">63.2782mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32665.118mil|Location2.X=33843.937mil|Location1.Y=27653.898mil|Location2.Y=28932.13mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32665.118mil|Location2.X=33843.937mil|Location1.Y=27653.898mil|Location2.Y=28932.13mil|Absolute=True">C1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="33173494">84.2607mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32665.118mil|Location2.X=33868.937mil|Location1.Y=27653.898mil|Location2.Y=28932.13mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32665.118mil|Location2.X=33868.937mil|Location1.Y=27653.898mil|Location2.Y=28932.13mil|Absolute=True">C2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="35822605">90.9894mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32974.213mil|Location2.X=34247.638mil|Location1.Y=27653.898mil|Location2.Y=29076.714mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32974.213mil|Location2.X=34247.638mil|Location1.Y=27653.898mil|Location2.Y=29076.714mil|Absolute=True">C3</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="39242291">99.6754mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32974.961mil|Location2.X=34647.638mil|Location1.Y=27653.898mil|Location2.Y=29099.331mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32974.961mil|Location2.X=34647.638mil|Location1.Y=27653.898mil|Location2.Y=29099.331mil|Absolute=True">C4</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="41029880">104.2159mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32665.118mil|Location2.X=34223.937mil|Location1.Y=28125.039mil|Location2.Y=29164.433mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32665.118mil|Location2.X=34223.937mil|Location1.Y=28125.039mil|Location2.Y=29164.433mil|Absolute=True">D</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="23895372">60.6942mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34027.87mil|Location2.X=34939.63mil|Location1.Y=28132.634mil|Location2.Y=29184.118mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34027.87mil|Location2.X=34939.63mil|Location1.Y=28132.634mil|Location2.Y=29184.118mil|Absolute=True">DA_AND</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="17000178">43.1805mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32665.118mil|Location2.X=34153.937mil|Location1.Y=28325.039mil|Location2.Y=29218.937mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32665.118mil|Location2.X=34153.937mil|Location1.Y=28325.039mil|Location2.Y=29218.937mil|Absolute=True">DA_IC</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="19054022">48.3972mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34355.646mil|Location2.X=34657.5mil|Location1.Y=26833.228mil|Location2.Y=27380.212mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34355.646mil|Location2.X=34657.5mil|Location1.Y=26833.228mil|Location2.Y=27380.212mil|Absolute=True">D_N</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="14318496">36.369mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34375.331mil|Location2.X=34647.5mil|Location1.Y=26843.228mil|Location2.Y=27370.212mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34375.331mil|Location2.X=34647.5mil|Location1.Y=26843.228mil|Location2.Y=27370.212mil|Absolute=True">D_P</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="13039587">33.1206mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32673.441mil|Location2.X=35058.937mil|Location1.Y=26617.457mil|Location2.Y=30528.937mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32673.441mil|Location2.X=35058.937mil|Location1.Y=26617.457mil|Location2.Y=30528.937mil|Absolute=True">GND</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="0">0mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32918.441mil|Location2.X=33894.118mil|Location1.Y=29317.87mil|Location2.Y=30180.654mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32918.441mil|Location2.X=33894.118mil|Location1.Y=29317.87mil|Location2.Y=30180.654mil|Absolute=True">IO1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="16929870">43.0019mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32961.339mil|Location2.X=34786.086mil|Location1.Y=27725.039mil|Location2.Y=29168.937mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32961.339mil|Location2.X=34786.086mil|Location1.Y=27725.039mil|Location2.Y=29168.937mil|Absolute=True">K1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="45268361">114.9816mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32974.213mil|Location2.X=34811.677mil|Location1.Y=27825.039mil|Location2.Y=29141.654mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32974.213mil|Location2.X=34811.677mil|Location1.Y=27825.039mil|Location2.Y=29141.654mil|Absolute=True">K2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="39724991">100.9015mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32974.961mil|Location2.X=34898.937mil|Location1.Y=27851.063mil|Location2.Y=29118.937mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32974.961mil|Location2.X=34898.937mil|Location1.Y=27851.063mil|Location2.Y=29118.937mil|Absolute=True">K3</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="36460201">92.6089mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32931.063mil|Location2.X=35007.5mil|Location1.Y=27616.063mil|Location2.Y=29096.899mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32931.063mil|Location2.X=35007.5mil|Location1.Y=27616.063mil|Location2.Y=29096.899mil|Absolute=True">K4</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="49834471">126.5796mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33781.063mil|Location2.X=34202.717mil|Location1.Y=29317.87mil|Location2.Y=29996.535mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33781.063mil|Location2.X=34202.717mil|Location1.Y=29317.87mil|Location2.Y=29996.535mil|Absolute=True">LCD_SCL</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="10466961">26.5861mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33761.063mil|Location2.X=34302.717mil|Location1.Y=29317.87mil|Location2.Y=29996.535mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33761.063mil|Location2.X=34302.717mil|Location1.Y=29317.87mil|Location2.Y=29996.535mil|Absolute=True">LCD_SDA</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="11647555">29.5848mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32995.685mil|Location2.X=33854.748mil|Location1.Y=29317.87mil|Location2.Y=29638.937mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32995.685mil|Location2.X=33854.748mil|Location1.Y=29317.87mil|Location2.Y=29638.937mil|Absolute=True">MISO</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="11485555">29.1733mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33074.425mil|Location2.X=33835.063mil|Location1.Y=29317.87mil|Location2.Y=29623.937mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33074.425mil|Location2.X=33835.063mil|Location1.Y=29317.87mil|Location2.Y=29623.937mil|Absolute=True">MOSI</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="10685815">27.142mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33568.185mil|Location2.X=35072.307mil|Location1.Y=28825.764mil|Location2.Y=29204.685mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33568.185mil|Location2.X=35072.307mil|Location1.Y=28825.764mil|Location2.Y=29204.685mil|Absolute=True">NRST</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="20003473">50.8088mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33151.063mil|Location2.X=33988.937mil|Location1.Y=29317.87mil|Location2.Y=29643.937mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33151.063mil|Location2.X=33988.937mil|Location1.Y=29317.87mil|Location2.Y=29643.937mil|Absolute=True">NSS</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="12295398">31.2303mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33497.362mil|Location2.X=33832.638mil|Location1.Y=27771.732mil|Location2.Y=27864.63mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33497.362mil|Location2.X=33832.638mil|Location1.Y=27771.732mil|Location2.Y=27864.63mil|Absolute=True">NetB10_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="2771056">7.0385mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33912.362mil|Location2.X=34247.638mil|Location1.Y=27771.732mil|Location2.Y=27864.63mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33912.362mil|Location2.X=34247.638mil|Location1.Y=27771.732mil|Location2.Y=27864.63mil|Absolute=True">NetB11_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="2771056">7.0385mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34312.362mil|Location2.X=34647.638mil|Location1.Y=27771.732mil|Location2.Y=27856.638mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34312.362mil|Location2.X=34647.638mil|Location1.Y=27771.732mil|Location2.Y=27856.638mil|Absolute=True">NetB12_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="2704846">6.8703mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33112.362mil|Location2.X=33447.638mil|Location1.Y=27476.732mil|Location2.Y=27569.63mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33112.362mil|Location2.X=33447.638mil|Location1.Y=27476.732mil|Location2.Y=27569.63mil|Absolute=True">NetB13_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="2771056">7.0385mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33497.362mil|Location2.X=33832.638mil|Location1.Y=27476.732mil|Location2.Y=27564.63mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33497.362mil|Location2.X=33832.638mil|Location1.Y=27476.732mil|Location2.Y=27564.63mil|Absolute=True">NetB14_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="2794050">7.0969mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33912.362mil|Location2.X=34247.638mil|Location1.Y=27476.732mil|Location2.Y=27564.63mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33912.362mil|Location2.X=34247.638mil|Location1.Y=27476.732mil|Location2.Y=27564.63mil|Absolute=True">NetB15_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="2729634">6.9333mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34312.362mil|Location2.X=34647.638mil|Location1.Y=27476.732mil|Location2.Y=27556.102mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34312.362mil|Location2.X=34647.638mil|Location1.Y=27476.732mil|Location2.Y=27556.102mil|Absolute=True">NetB16_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="2646792">6.7229mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33117.362mil|Location2.X=33452.638mil|Location1.Y=28451.063mil|Location2.Y=28544.63mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33117.362mil|Location2.X=33452.638mil|Location1.Y=28451.063mil|Location2.Y=28544.63mil|Absolute=True">NetB1_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="4129162">10.4881mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33497.362mil|Location2.X=33832.638mil|Location1.Y=28456.732mil|Location2.Y=28544.63mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33497.362mil|Location2.X=33832.638mil|Location1.Y=28456.732mil|Location2.Y=28544.63mil|Absolute=True">NetB2_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="2876892">7.3073mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33912.362mil|Location2.X=34247.638mil|Location1.Y=28456.732mil|Location2.Y=28549.63mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33912.362mil|Location2.X=34247.638mil|Location1.Y=28456.732mil|Location2.Y=28549.63mil|Absolute=True">NetB3_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="2771056">7.0385mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34312.362mil|Location2.X=34647.638mil|Location1.Y=28456.732mil|Location2.Y=28549.63mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34312.362mil|Location2.X=34647.638mil|Location1.Y=28456.732mil|Location2.Y=28549.63mil|Absolute=True">NetB4_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="2771056">7.0385mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33117.362mil|Location2.X=33452.638mil|Location1.Y=28116.063mil|Location2.Y=28214.63mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33117.362mil|Location2.X=33452.638mil|Location1.Y=28116.063mil|Location2.Y=28214.63mil|Absolute=True">NetB5_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="3825837">9.7176mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33497.362mil|Location2.X=33832.638mil|Location1.Y=28116.732mil|Location2.Y=28214.63mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33497.362mil|Location2.X=33832.638mil|Location1.Y=28116.732mil|Location2.Y=28214.63mil|Absolute=True">NetB6_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="2876892">7.3073mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33912.362mil|Location2.X=34247.638mil|Location1.Y=28116.732mil|Location2.Y=28224.63mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33912.362mil|Location2.X=34247.638mil|Location1.Y=28116.732mil|Location2.Y=28224.63mil|Absolute=True">NetB7_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="2895320">7.3541mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34312.362mil|Location2.X=34647.638mil|Location1.Y=28116.732mil|Location2.Y=28219.63mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34312.362mil|Location2.X=34647.638mil|Location1.Y=28116.732mil|Location2.Y=28219.63mil|Absolute=True">NetB8_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="2853898">7.2489mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33117.362mil|Location2.X=33452.638mil|Location1.Y=27771.732mil|Location2.Y=27918.937mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33117.362mil|Location2.X=33452.638mil|Location1.Y=27771.732mil|Location2.Y=27918.937mil|Absolute=True">NetB9_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="4084726">10.3752mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33488.992mil|Location2.X=33642.13mil|Location1.Y=28926.197mil|Location2.Y=29056.575mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33488.992mil|Location2.X=33642.13mil|Location1.Y=28926.197mil|Location2.Y=29056.575mil|Absolute=True">NetC10_2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="1751396">4.4485mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33933.441mil|Location2.X=33996.559mil|Location1.Y=28790.764mil|Location2.Y=28932.13mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33933.441mil|Location2.X=33996.559mil|Location1.Y=28790.764mil|Location2.Y=28932.13mil|Absolute=True">NetC12_2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="805724">2.0465mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32893.441mil|Location2.X=33044.882mil|Location1.Y=28125.039mil|Location2.Y=28194.961mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32893.441mil|Location2.X=33044.882mil|Location1.Y=28125.039mil|Location2.Y=28194.961mil|Absolute=True">NetC26_2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="871718">2.2142mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32893.441mil|Location2.X=33044.882mil|Location1.Y=28225.039mil|Location2.Y=28301.205mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32893.441mil|Location2.X=33044.882mil|Location1.Y=28225.039mil|Location2.Y=28301.205mil|Absolute=True">NetC27_2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="917705">2.331mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34143.795mil|Location2.X=34260.85mil|Location1.Y=27211.315mil|Location2.Y=27258.685mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34143.795mil|Location2.X=34260.85mil|Location1.Y=27211.315mil|Location2.Y=27258.685mil|Absolute=True">NetC28_2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="751933">1.9099mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33180.764mil|Location2.X=33642.13mil|Location1.Y=29223.362mil|Location2.Y=29374.803mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33180.764mil|Location2.X=33642.13mil|Location1.Y=29223.362mil|Location2.Y=29374.803mil|Absolute=True">NetC2_2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="4489244">11.4027mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33190.764mil|Location2.X=33642.13mil|Location1.Y=29128.441mil|Location2.Y=29252.756mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33190.764mil|Location2.X=33642.13mil|Location1.Y=29128.441mil|Location2.Y=29252.756mil|Absolute=True">NetC5_2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="4204233">10.6788mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34027.87mil|Location2.X=34234.236mil|Location1.Y=29198.441mil|Location2.Y=29262.858mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34027.87mil|Location2.X=34234.236mil|Location1.Y=29198.441mil|Location2.Y=29262.858mil|Absolute=True">NetC6_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="1578756">4.01mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32965.764mil|Location2.X=33642.13mil|Location1.Y=29180.512mil|Location2.Y=29356.559mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32965.764mil|Location2.X=33642.13mil|Location1.Y=29180.512mil|Location2.Y=29356.559mil|Absolute=True">NetC7_2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="6910417">17.5525mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32961.197mil|Location2.X=33642.13mil|Location1.Y=28995mil|Location2.Y=29184.118mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32961.197mil|Location2.X=33642.13mil|Location1.Y=28995mil|Location2.Y=29184.118mil|Absolute=True">NetC8_2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="7077181">17.976mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32665.118mil|Location2.X=32816.559mil|Location1.Y=28161.669mil|Location2.Y=28294.961mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32665.118mil|Location2.X=32816.559mil|Location1.Y=28161.669mil|Location2.Y=28294.961mil|Absolute=True">NetIC2_13</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="2051394">5.2105mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34811.551mil|Location2.X=34862.858mil|Location1.Y=27901.295mil|Location2.Y=27967.366mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34811.551mil|Location2.X=34862.858mil|Location1.Y=27901.295mil|Location2.Y=27967.366mil|Absolute=True">NetIC3_3</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="255906">0.65mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34888.323mil|Location2.X=34914.039mil|Location1.Y=27901.295mil|Location2.Y=28198.705mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34888.323mil|Location2.X=34914.039mil|Location1.Y=27901.295mil|Location2.Y=28198.705mil|Absolute=True">NetIC3_6</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="2313386">5.876mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34339.465mil|Location2.X=34473.685mil|Location1.Y=27059.78mil|Location2.Y=27164.748mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34339.465mil|Location2.X=34473.685mil|Location1.Y=27059.78mil|Location2.Y=27164.748mil|Absolute=True">NetIC5_8</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="1444154">3.6682mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34301.315mil|Location2.X=34348.685mil|Location1.Y=27059.78mil|Location2.Y=27164.748mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34301.315mil|Location2.X=34348.685mil|Location1.Y=27059.78mil|Location2.Y=27164.748mil|Absolute=True">NetIC5_9</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="654445">1.6623mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33205.941mil|Location2.X=33304.098mil|Location1.Y=30068.622mil|Location2.Y=30526.913mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33205.941mil|Location2.X=33304.098mil|Location1.Y=30068.622mil|Location2.Y=30526.913mil|Absolute=True">NetJ1_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="2807444">7.1309mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33987.752mil|Location2.X=34112.701mil|Location1.Y=26678.441mil|Location2.Y=26741.559mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33987.752mil|Location2.X=34112.701mil|Location1.Y=26678.441mil|Location2.Y=26741.559mil|Absolute=True">NetJ2_2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="682283">1.733mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33688.441mil|Location2.X=33842.248mil|Location1.Y=26742.22mil|Location2.Y=26933.331mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33688.441mil|Location2.X=33842.248mil|Location1.Y=26742.22mil|Location2.Y=26933.331mil|Absolute=True">NetJ2_6</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="2037110">5.1743mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33608.441mil|Location2.X=33842.248mil|Location1.Y=26692.22mil|Location2.Y=26933.331mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33608.441mil|Location2.X=33842.248mil|Location1.Y=26692.22mil|Location2.Y=26933.331mil|Absolute=True">NetJ2_7</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="2909902">7.3912mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32672.693mil|Location2.X=32858.842mil|Location1.Y=26683.913mil|Location2.Y=26740.22mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32672.693mil|Location2.X=32858.842mil|Location1.Y=26683.913mil|Location2.Y=26740.22mil|Absolute=True">NetL2_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="1257901">3.1951mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32672.693mil|Location2.X=32858.842mil|Location1.Y=26740.094mil|Location2.Y=26806.087mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32672.693mil|Location2.X=32858.842mil|Location1.Y=26740.094mil|Location2.Y=26806.087mil|Absolute=True">NetL2_2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="1298017">3.297mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33532.5mil|Location2.X=33695.748mil|Location1.Y=26744.252mil|Location2.Y=27012.071mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33532.5mil|Location2.X=33695.748mil|Location1.Y=26744.252mil|Location2.Y=27012.071mil|Absolute=True">NetLD1_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="3460133">8.7887mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33464.252mil|Location2.X=33751.559mil|Location1.Y=26744.252mil|Location2.Y=27057.5mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33464.252mil|Location2.X=33751.559mil|Location1.Y=26744.252mil|Location2.Y=27057.5mil|Absolute=True">NetLD2_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="5137669">13.0497mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32897.142mil|Location2.X=33111.559mil|Location1.Y=26720.41mil|Location2.Y=26858.331mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32897.142mil|Location2.X=33111.559mil|Location1.Y=26720.41mil|Location2.Y=26858.331mil|Absolute=True">NetR10_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="2045242">5.1949mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32897.142mil|Location2.X=33018.331mil|Location1.Y=26683.441mil|Location2.Y=26746.559mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32897.142mil|Location2.X=33018.331mil|Location1.Y=26683.441mil|Location2.Y=26746.559mil|Absolute=True">NetR11_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="766133">1.946mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32893.441mil|Location2.X=33036.559mil|Location1.Y=26759.78mil|Location2.Y=26858.331mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32893.441mil|Location2.X=33036.559mil|Location1.Y=26759.78mil|Location2.Y=26858.331mil|Absolute=True">NetR9_2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="1476734">3.7509mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32916.945mil|Location2.X=33874.433mil|Location1.Y=29317.87mil|Location2.Y=29653.937mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=32916.945mil|Location2.X=33874.433mil|Location1.Y=29317.87mil|Location2.Y=29653.937mil|Absolute=True">RF_SCK</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="12603296">32.0124mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33972.732mil|Location2.X=34972.307mil|Location1.Y=29125.315mil|Location2.Y=29393.937mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33972.732mil|Location2.X=34972.307mil|Location1.Y=29125.315mil|Location2.Y=29393.937mil|Absolute=True">SWCLK</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="10975529">27.8778mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34027.87mil|Location2.X=35072.307mil|Location1.Y=29186.063mil|Location2.Y=29328.937mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34027.87mil|Location2.X=35072.307mil|Location1.Y=29186.063mil|Location2.Y=29328.937mil|Absolute=True">SWDIO</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="10588512">26.8948mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33661.063mil|Location2.X=34412.5mil|Location1.Y=27282.732mil|Location2.Y=29097.5mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33661.063mil|Location2.X=34412.5mil|Location1.Y=27282.732mil|Location2.Y=29097.5mil|Absolute=True">UART2_RX</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="27586882">70.0707mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33568.185mil|Location2.X=34427.5mil|Location1.Y=27282.732mil|Location2.Y=29132.5mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=33568.185mil|Location2.X=34427.5mil|Location1.Y=27282.732mil|Location2.Y=29132.5mil|Absolute=True">UART2_TX</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="28148530">71.4973mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34378.835mil|Location2.X=34552.5mil|Location1.Y=27203.992mil|Location2.Y=27277.284mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34378.835mil|Location2.X=34552.5mil|Location1.Y=27203.992mil|Location2.Y=27277.284mil|Absolute=True">USB_FS_N</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="2243913">5.6995mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34378.835mil|Location2.X=34592.465mil|Location1.Y=27209.976mil|Location2.Y=27287.284mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=34378.835mil|Location2.X=34592.465mil|Location1.Y=27209.976mil|Location2.Y=27287.284mil|Absolute=True">USB_FS_P</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="2409599">6.1204mm
+			</a></td>
+</tr>
+</table></a><hr color="#EEEEEE"><a href="#top" style="font-size: 0.9em">Back to top</a><br><br></body>
+</html>

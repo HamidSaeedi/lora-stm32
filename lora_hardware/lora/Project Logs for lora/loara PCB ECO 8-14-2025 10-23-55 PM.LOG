@@ -1,0 +1,87 @@
+Removed Member From Class: ClassName=RF Member=C10
+Removed Member From Class: ClassName=RF Member=C12
+Removed Member From Class: ClassName=Designator Member=C17
+Removed Member From Class: ClassName=Designator Member=C18
+Removed Member From Class: ClassName=Designator Member=C19
+Removed Member From Class: ClassName=k Member=C19
+Removed Member From Class: ClassName=USB Member=C19
+Removed Member From Class: ClassName=k Member=C24
+Removed Member From Class: ClassName=USB Member=C24
+Removed Member From Class: ClassName=USB Member=C26
+Removed Member From Class: ClassName=Designator Member=R7
+Removed Member From Class: ClassName=Interconnect Member=R11
+Removed Member From Class: ClassName=Interconnect Member=R13
+Removed Member From Class: ClassName=Interconnect Member=R15
+Removed Member From Class: ClassName=k Member=R32
+Removed Member From Class: ClassName=k Member=R36
+Removed Member From Class: ClassName=k Member=R37
+Removed Member From Class: ClassName=USB Member=R43
+Added Component: Designator=J?(HDR_F_2X2)
+Add component (AddParameter): Name = "Category"; Value = "Connector"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "IPN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Type"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NRST Pin=J?-2
+Added Pin To Net: NetName=GND Pin=J?-3
+Added Pin To Net: NetName=SWCLK Pin=IC1-49
+Added Pin To Net: NetName=SWCLK Pin=J?-1
+Added Net: Name=SWCLK
+Added Pin To Net: NetName=SWDIO Pin=IC1-46
+Added Pin To Net: NetName=SWDIO Pin=J?-4
+Added Net: Name=SWDIO
+Added Member To Class: ClassName=MCU Member=Component C1 100nF
+Added Member To Class: ClassName=MCU Member=Component C2 18pF
+Added Member To Class: ClassName=MCU Member=Component C3 100nF
+Added Member To Class: ClassName=MCU Member=Component C5 18pF
+Added Member To Class: ClassName=MCU Member=Component C7 18pF
+Added Member To Class: ClassName=MCU Member=Component C9 100nF
+Added Member To Class: ClassName=MCU Member=Component C11 100nF
+Added Member To Class: ClassName=MCU Member=Component C13 100nF
+Added Member To Class: ClassName=MCU Member=Component C14 100nF
+Added Member To Class: ClassName=RF Member=Component C15 100nF
+Added Member To Class: ClassName=RF Member=Component C16 10uF
+Added Member To Class: ClassName=RF Member=Component C20 10uF
+Added Member To Class: ClassName=Designator Member=Component C21 47uF
+Added Member To Class: ClassName=Designator Member=Component C22 47uF
+Added Member To Class: ClassName=Designator Member=Component C23 10uF
+Added Member To Class: ClassName=k Member=Component C25 100nF
+Added Member To Class: ClassName=k Member=Component C27 3.3UF
+Added Member To Class: ClassName=USB Member=Component C28 4,7uF
+Added Member To Class: ClassName=USB Member=Component C29 100nF
+Added Member To Class: ClassName=USB Member=Component C30 100nF
+Added Member To Class: ClassName=MCU Member=Component IC1 STM32F405RGT6
+Added Member To Class: ClassName=k Member=Component IC2 MM74C922N
+Added Member To Class: ClassName=k Member=Component IC3 74LVC00APW,112
+Added Member To Class: ClassName=USB Member=Component IC4
+Added Member To Class: ClassName=USB Member=Component IC5 CP2104-MINIEK
+Added Member To Class: ClassName=MCU Member=Component J? Female Header dual 2
+Added Member To Class: ClassName=MCU Member=Component R2 10k
+Added Member To Class: ClassName=RF Member=Component R3 10k
+Added Member To Class: ClassName=RF Member=Component R4 DNP
+Added Member To Class: ClassName=RF Member=Component R5 0R
+Added Member To Class: ClassName=RF Member=Component R6 0R
+Added Member To Class: ClassName=RF Member=Component R7 0R
+Added Member To Class: ClassName=Designator Member=Component R9 510k
+Added Member To Class: ClassName=Designator Member=Component R10 10k
+Added Member To Class: ClassName=Designator Member=Component R14 1k
+Added Member To Class: ClassName=Designator Member=Component R15 1.1k
+Added Member To Class: ClassName=Interconnect Member=Component R19 0R
+Added Member To Class: ClassName=Interconnect Member=Component R20 0R
+Added Member To Class: ClassName=Interconnect Member=Component R23 0R
+Added Member To Class: ClassName=Interconnect Member=Component R25 0R
+Added Member To Class: ClassName=Interconnect Member=Component R26 0R
+Added Member To Class: ClassName=Interconnect Member=Component R27 0R
+Added Member To Class: ClassName=Interconnect Member=Component R35 0R
+Added Member To Class: ClassName=Interconnect Member=Component R37 0R
+Added Member To Class: ClassName=k Member=Component R38 10k
+Added Member To Class: ClassName=k Member=Component R39 10k
+Added Member To Class: ClassName=k Member=Component R40 10k
+Added Member To Class: ClassName=k Member=Component R41 DNP
+Added Member To Class: ClassName=k Member=Component R42 10K
+Added Member To Class: ClassName=USB Member=Component R46 24k
+Added Member To Class: ClassName=USB Member=Component R47 10k
+Added Member To Class: ClassName=USB Member=Component R48 27k

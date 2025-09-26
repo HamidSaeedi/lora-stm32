@@ -1,0 +1,35 @@
+Add Component: Footprint Not Found L0805
+Added Component: Designator=testb(PB_OMRON_B3F-1000)
+Add component (AddParameter): Name = "Author"; Value = "CERN DEM JMW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Type"; Value = "Standard"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeight"; Value = "4.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "CreateDate"; Value = "10/23/2008"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Family"; Value = "Push Button"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HelpURL"; Value = "\\cern.ch\dfs\Applications\Altium\Datasheets\PB_OMRON_B3F-1000.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "5/6/2009"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "OMRON"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounted"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "6x6mm Model, Horizontal, Flat Plunger Type (without Ground Terminal) Pushbutton Switch, OMRON B3F Series"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Description"; Value = "24VDC 50mA SPST-NO Tactile Push-Button Switch (h=4.5mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "PB_OMRON_B3F-1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pin Count"; Value = "4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PressFit"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Sense"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SMD"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Socket"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "None"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin L1-1
+Add Pin To Net: Unknown Pin: Pin L1-2
+Add Net: Net with name "NetC?_2" already exists
+Added Pin To Net: NetName=Nettestb_1 Pin=testb-1
+Added Pin To Net: NetName=Nettestb_1 Pin=testb-2
+Added Net: Name=Nettestb_1
+Added Pin To Net: NetName=Nettestb_3 Pin=testb-3
+Added Pin To Net: NetName=Nettestb_3 Pin=testb-4
+Added Net: Name=Nettestb_3
+Added Member To Class: ClassName=KeyPad Member=Component C? 330nF
+Added Member To Class: ClassName=KeyPad Member=Component C? 100nF
+Add Class Member: Failed to add class member : Component L1 Inductor SMD NC 0805
+Added Member To Class: ClassName=KeyPad Member=Component R? 10K
+Added Member To Class: ClassName=KeyPad Member=Component testb Push Button

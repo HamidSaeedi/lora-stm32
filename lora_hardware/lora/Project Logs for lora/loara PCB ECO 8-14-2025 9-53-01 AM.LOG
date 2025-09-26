@@ -1,0 +1,16 @@
+Removed Member From Class: ClassName=MCU Member=R8
+Removed Member From Class: ClassName=MCU Member=R15
+Removed Member From Class: ClassName=PWR Member=R15
+Removed Member From Class: ClassName=PWR Member=R16
+Added Member To Class: ClassName=MCU Member=Component R2 10k
+Added Member To Class: ClassName=MCU Member=Component R3 10k
+Added Member To Class: ClassName=MCU Member=Component R4 10k
+Added Member To Class: ClassName=PWR Member=Component R5 510k
+Added Member To Class: ClassName=PWR Member=Component R6 10k
+Added Member To Class: ClassName=PWR Member=Component R7 10k
+Added Member To Class: ClassName=PWR Member=Component R9 1k
+Added Member To Class: ClassName=PWR Member=Component R10 1k
+Added Member To Class: ClassName=PWR Member=Component R11 1.1k
+Added Member To Class: ClassName=KeyPad Member=Component R12 10k
+Added Member To Class: ClassName=KeyPad Member=Component R13 10k
+Added Member To Class: ClassName=KeyPad Member=Component R14 10k

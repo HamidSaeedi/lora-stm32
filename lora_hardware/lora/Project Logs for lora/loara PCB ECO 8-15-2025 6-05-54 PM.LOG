@@ -1,0 +1,40 @@
+Change Component Designator: OldDesignator=# NewDesignator=B15
+Change Component Designator: OldDesignator=* NewDesignator=B13
+Change Component Designator: OldDesignator=0 NewDesignator=B14
+Change Component Designator: OldDesignator=1 NewDesignator=B1
+Change Component Designator: OldDesignator=2 NewDesignator=B2
+Change Component Designator: OldDesignator=3 NewDesignator=B3
+Change Component Designator: OldDesignator=4 NewDesignator=B5
+Change Component Designator: OldDesignator=5 NewDesignator=B6
+Change Component Designator: OldDesignator=6 NewDesignator=B7
+Change Component Designator: OldDesignator=7 NewDesignator=B9
+Change Component Designator: OldDesignator=8 NewDesignator=B10
+Change Component Designator: OldDesignator=9 NewDesignator=B11
+Change Component Designator: OldDesignator=CHR NewDesignator=LD2
+Change Component Designator: OldDesignator=DOWN NewDesignator=B8
+Change Component Designator: OldDesignator=LEFT NewDesignator=B16
+Change Component Designator: OldDesignator=NRST NewDesignator=NRST1
+Change Component Designator: OldDesignator=RIGHT NewDesignator=B12
+Change Component Designator: OldDesignator=STNB NewDesignator=LD3
+Change Component Designator: OldDesignator=UP NewDesignator=B4
+Add Component: Footprint Not Found MLT8530
+Added Member To Class: ClassName=k Member=Component B1 Push Button
+Added Member To Class: ClassName=k Member=Component B2 Push Button
+Added Member To Class: ClassName=k Member=Component B3 Push Button
+Added Member To Class: ClassName=k Member=Component B4 Push Button
+Added Member To Class: ClassName=k Member=Component B5 Push Button
+Added Member To Class: ClassName=k Member=Component B6 Push Button
+Added Member To Class: ClassName=k Member=Component B7 Push Button
+Added Member To Class: ClassName=k Member=Component B8 Push Button
+Added Member To Class: ClassName=k Member=Component B9 Push Button
+Added Member To Class: ClassName=k Member=Component B10 Push Button
+Added Member To Class: ClassName=k Member=Component B11 Push Button
+Added Member To Class: ClassName=k Member=Component B12 Push Button
+Added Member To Class: ClassName=k Member=Component B13 Push Button
+Added Member To Class: ClassName=k Member=Component B14 Push Button
+Added Member To Class: ClassName=k Member=Component B15 Push Button
+Added Member To Class: ClassName=k Member=Component B16 Push Button
+Added Member To Class: ClassName=Designator Member=Component LD2 Red
+Added Member To Class: ClassName=Designator Member=Component LD3 Green
+Add Class Member: Failed to add class member : Component LS? MLT-8530
+Added Member To Class: ClassName=MCU Member=Component NRST1 Push Button

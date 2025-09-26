@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PNG to OLED Binary Converter</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+            color: #fff;
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .container {
+            max-width: 1200px;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #ccc;
+        }
+        
+        .main-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .upload-container {
+            flex: 1;
+            min-width: 300px;
+            background: #222;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+            text-align: center;
+        }
+        
+        .preview-container {
+            flex: 1;
+            min-width: 300px;
+            background: #222;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+            text-align: center;
+        }
+        
+        #image-preview {
+            max-width: 100%;
+            max-height: 300px;
+            margin-top: 15px;
+            border: 2px solid #444;
+            border-radius: 5px;
+            image-rendering: pixelated;
+        }
+        
+        #pixel-preview {
+            max-width: 100%;
+            max-height: 300px;
+            margin-top: 15px;
+            border: 2px solid #444;
+            border-radius: 5px;
+            image-rendering: pixelated;
+        }
+        
+        .control-group {
+            background: #222;
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 15px;
+            box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+        }
+        
+        h2 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #ffd700;
+        }
+        
+        .button-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 15px;
+            justify-content: center;
+        }
+        
+        button {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            background: #4a4a4a;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        button:hover {
+            background: #5a5a5a;
+            transform: translateY(-2px);
+        }
+        
+        button.primary {
+            background: #ffd700;
+            color: #333;
+        }
+        
+        button.primary:hover {
+            background: #ffcc00;
+        }
+        
+        button.danger {
+            background: #e74c3c;
+        }
+        
+        button.danger:hover {
+            background: #c0392b;
+        }
+        
+        .upload-area {
+            border: 2px dashed #666;
+            border-radius: 10px;
+            padding: 30px;
+            text-align: center;
+            margin: 20px 0;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .upload-area:hover {
+            border-color: #ffd700;
+            background: rgba(255, 215, 0, 0.1);
+        }
+        
+        .upload-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            color: #ffd700;
+        }
+        
+        .output-container {
+            background: #222;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+            margin-top: 20px;
+        }
+        
+        #binary-output {
+            width: 100%;
+            min-height: 200px;
+            max-height: 400px;
+            background: #333;
+            color: #0f0;
+            font-family: monospace;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            white-space: pre-wrap;
+            margin-top: 10px;
+            font-size: 0.8rem;
+            overflow-y: auto;
+        }
+        
+        .instructions {
+            margin-top: 20px;
+            line-height: 1.6;
+        }
+        
+        .instructions ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+        
+        footer {
+            margin-top: 30px;
+            text-align: center;
+            color: #ccc;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .main-content {
+                flex-direction: column;
+            }
+        }
+        
+        .threshold-control {
+            display: flex;
+            align-items: center;
+            margin: 15px 0;
+        }
+        
+        .threshold-control label {
+            margin-right: 10px;
+            min-width: 100px;
+        }
+        
+        #threshold {
+            flex: 1;
+        }
+        
+        #threshold-value {
+            min-width: 30px;
+            text-align: right;
+        }
+        
+        .dimension-controls {
+            display: flex;
+            gap: 15px;
+            margin: 15px 0;
+        }
+        
+        .dimension-control {
+            flex: 1;
+        }
+        
+        .dimension-control input {
+            width: 100%;
+            padding: 8px;
+            border: 2px solid #444;
+            border-radius: 5px;
+            background: #333;
+            color: white;
+        }
+        
+        .preview-info {
+            margin: 10px 0;
+            color: #ffd700;
+            font-weight: bold;
+        }
+        
+        .preview-row {
+            display: flex;
+            gap: 20px;
+            margin-top: 15px;
+        }
+        
+        .preview-box {
+            flex: 1;
+            text-align: center;
+        }
+        
+        .array-name-input {
+            margin: 15px 0;
+        }
+        
+        .array-name-input input {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #444;
+            border-radius: 5px;
+            background: #333;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>PNG to OLED Binary Converter</h1>
+            <p class="subtitle">Convert images to C-style 2D arrays for OLED displays</p>
+        </header>
+        
+        <div class="main-content">
+            <div class="upload-container">
+                <h2>Upload Image</h2>
+                
+                <div class="upload-area" id="drop-area">
+                    <div class="upload-icon">📁</div>
+                    <p>Drag & drop your image here</p>
+                    <p>or</p>
+                    <button class="primary" id="select-button">Select Image</button>
+                    <input type="file" id="file-input" accept=".png,.bmp,.jpg,.jpeg" style="display: none;">
+                </div>
+                
+                <div class="control-group">
+                    <h2>Conversion Settings</h2>
+                    
+                    <div class="threshold-control">
+                        <label for="threshold">Threshold:</label>
+                        <input type="range" id="threshold" min="0" max="255" value="128">
+                        <span id="threshold-value">128</span>
+                    </div>
+                    
+                    <div class="dimension-controls">
+                        <div class="dimension-control">
+                            <label for="width-input">Width:</label>
+                            <input type="number" id="width-input" min="1" max="256" value="128">
+                        </div>
+                        <div class="dimension-control">
+                            <label for="height-input">Height:</label>
+                            <input type="number" id="height-input" min="1" max="256" value="64">
+                        </div>
+                    </div>
+                    
+                    <div class="array-name-input">
+                        <label for="array-name">Array Name:</label>
+                        <input type="text" id="array-name" value="oled_bitmap" placeholder="Enter array name">
+                    </div>
+                    
+                    <div class="button-group">
+                        <button id="convert-btn" class="primary">Convert to C Array</button>
+                        <button id="invert-btn">Invert Colors</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="preview-container">
+                <h2>Image Previews</h2>
+                <div class="preview-info" id="dimension-info">Dimensions: 128x64</div>
+                
+                <div class="preview-row">
+                    <div class="preview-box">
+                        <h3>Original Image</h3>
+                        <img id="image-preview" src="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==" alt="Original image preview">
+                    </div>
+                    <div class="preview-box">
+                        <h3>Processed Pixels</h3>
+                        <canvas id="pixel-preview" width="128" height="64"></canvas>
+                    </div>
+                </div>
+                
+                <div class="output-container">
+                    <h2>C Array Output</h2>
+                    <div class="button-group">
+                        <button id="copy-btn">Copy to Clipboard</button>
+                        <button id="download-btn">Download .h File</button>
+                    </div>
+                    <div id="binary-output">Upload an image and click "Convert to C Array"</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="instructions">
+            <h2>How to Use:</h2>
+            <ul>
+                <li>Upload an image (PNG, JPG, BMP)</li>
+                <li>Adjust the threshold to control how pixels are converted to 1s and 0s</li>
+                <li>Set the desired width and height for your OLED display</li>
+                <li>Enter a name for your C array variable</li>
+                <li>Click "Convert to C Array" to generate the 2D array representation</li>
+                <li>Use "Invert Colors" if you need to swap 1s and 0s</li>
+                <li>Copy the output or download it as a header file</li>
+            </ul>
+        </div>
+        
+        <footer>
+            <p>Created for OLED display projects | All processing happens in your browser</p>
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const fileInput = document.getElementById('file-input');
+            const selectButton = document.getElementById('select-button');
+            const dropArea = document.getElementById('drop-area');
+            const imagePreview = document.getElementById('image-preview');
+            const pixelPreview = document.getElementById('pixel-preview');
+            const convertBtn = document.getElementById('convert-btn');
+            const invertBtn = document.getElementById('invert-btn');
+            const copyBtn = document.getElementById('copy-btn');
+            const downloadBtn = document.getElementById('download-btn');
+            const thresholdSlider = document.getElementById('threshold');
+            const thresholdValue = document.getElementById('threshold-value');
+            const widthInput = document.getElementById('width-input');
+            const heightInput = document.getElementById('height-input');
+            const arrayNameInput = document.getElementById('array-name');
+            const dimensionInfo = document.getElementById('dimension-info');
+            const binaryOutput = document.getElementById('binary-output');
+            
+            const pCtx = pixelPreview.getContext('2d');
+            
+            let imageData = null;
+            let inverted = false;
+            let threshold = 128;
+            let width = 128;
+            let height = 64;
+            
+            // Set up event listeners
+            selectButton.addEventListener('click', function() {
+                fileInput.click();
+            });
+            
+            fileInput.addEventListener('change', handleFileSelect);
+            
+            dropArea.addEventListener('dragover', function(e) {
+                e.preventDefault();
+                dropArea.style.borderColor = '#ffd700';
+                dropArea.style.backgroundColor = 'rgba(255, 215, 0, 0.2)';
+            });
+            
+            dropArea.addEventListener('dragleave', function() {
+                dropArea.style.borderColor = '#666';
+                dropArea.style.backgroundColor = 'transparent';
+            });
+            
+            dropArea.addEventListener('drop', function(e) {
+                e.preventDefault();
+                dropArea.style.borderColor = '#666';
+                dropArea.style.backgroundColor = 'transparent';
+                
+                if (e.dataTransfer.files.length) {
+                    fileInput.files = e.dataTransfer.files;
+                    handleFileSelect();
+                }
+            });
+            
+            thresholdSlider.addEventListener('input', function() {
+                threshold = parseInt(thresholdSlider.value);
+                thresholdValue.textContent = threshold;
+                if (imageData) updatePixelPreview();
+            });
+            
+            widthInput.addEventListener('input', function() {
+                width = parseInt(widthInput.value);
+                updateDimensionInfo();
+                if (imagePreview.src && imagePreview.src !== window.location.href) {
+                    handleFileSelect();
+                }
+            });
+            
+            heightInput.addEventListener('input', function() {
+                height = parseInt(heightInput.value);
+                updateDimensionInfo();
+                if (imagePreview.src && imagePreview.src !== window.location.href) {
+                    handleFileSelect();
+                }
+            });
+            
+            convertBtn.addEventListener('click', convertImageToCArray);
+            invertBtn.addEventListener('click', toggleInvert);
+            copyBtn.addEventListener('click', copyToClipboard);
+            downloadBtn.addEventListener('click', downloadHeaderFile);
+            
+            function updateDimensionInfo() {
+                dimensionInfo.textContent = `Dimensions: ${width}x${height}`;
+                pixelPreview.width = width;
+                pixelPreview.height = height;
+                pixelPreview.style.width = (width * 2) + 'px';
+                pixelPreview.style.height = (height * 2) + 'px';
+            }
+            
+            function handleFileSelect() {
+                if (!fileInput.files.length) return;
+                
+                const file = fileInput.files[0];
+                if (!file.type.match('image.*') && !file.name.match(/\.(png|jpg|jpeg|bmp)$/i)) {
+                    alert('Please select an image file (PNG, JPG, BMP)');
+                    return;
+                }
+                
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    imagePreview.src = e.target.result;
+                    
+                    // Create offscreen image to get pixel data
+                    const img = new Image();
+                    img.onload = function() {
+                        // Create canvas to get image data
+                        const canvas = document.createElement('canvas');
+                        const ctx = canvas.getContext('2d');
+                        
+                        // Set canvas dimensions to match the desired output size
+                        canvas.width = width;
+                        canvas.height = height;
+                        
+                        // Draw image to canvas, scaling to desired dimensions
+                        ctx.drawImage(img, 0, 0, width, height);
+                        
+                        // Store image data for processing
+                        imageData = ctx.getImageData(0, 0, width, height);
+                        
+                        // Update the pixel preview
+                        updatePixelPreview();
+                    };
+                    img.src = e.target.result;
+                };
+                reader.readAsDataURL(file);
+            }
+            
+            function updatePixelPreview() {
+                if (!imageData) return;
+                
+                pCtx.clearRect(0, 0, width, height);
+                const data = imageData.data;
+                
+                for (let y = 0; y < height; y++) {
+                    for (let x = 0; x < width; x++) {
+                        const idx = (y * width + x) * 4;
+                        const r = data[idx];
+                        const g = data[idx + 1];
+                        const b = data[idx + 2];
+                        
+                        // Calculate brightness (weighted average)
+                        const brightness = 0.299 * r + 0.587 * g + 0.114 * b;
+                        
+                        // Determine if pixel is on or off based on threshold
+                        const isOn = inverted ? (brightness < threshold) : (brightness >= threshold);
+                        
+                        // Draw the pixel
+                        pCtx.fillStyle = isOn ? '#ffffff' : '#000000';
+                        pCtx.fillRect(x, y, 1, 1);
+                    }
+                }
+            }
+            
+            function convertImageToCArray() {
+                if (!imageData) {
+                    alert('Please upload an image first');
+                    return;
+                }
+                
+                const arrayName = arrayNameInput.value || 'oled_bitmap';
+                let cArray = `// Generated OLED bitmap\n`;
+                cArray += `// Width: ${width}, Height: ${height}\n`;
+                cArray += `const uint8_t ${arrayName}[${height}][${width}] = {\n`;
+                
+                const data = imageData.data;
+                
+                for (let y = 0; y < height; y++) {
+                    cArray += '    {';
+                    for (let x = 0; x < width; x++) {
+                        const idx = (y * width + x) * 4;
+                        const r = data[idx];
+                        const g = data[idx + 1];
+                        const b = data[idx + 2];
+                        
+                        // Calculate brightness (weighted average)
+                        const brightness = 0.299 * r + 0.587 * g + 0.114 * b;
+                        
+                        // Determine if pixel is on or off based on threshold
+                        const isOn = inverted ? (brightness < threshold) : (brightness >= threshold);
+                        cArray += isOn ? '1' : '0';
+                        
+                        if (x < width - 1) cArray += ', ';
+                    }
+                    cArray += '}';
+                    if (y < height - 1) cArray += ',';
+                    cArray += '\n';
+                }
+                
+                cArray += '};';
+                
+                binaryOutput.textContent = cArray;
+                updatePixelPreview();
+            }
+            
+            function toggleInvert() {
+                inverted = !inverted;
+                invertBtn.textContent = inverted ? 'Normal Colors' : 'Invert Colors';
+                
+                // Update preview and reconvert if we already have a conversion
+                if (imageData) updatePixelPreview();
+                if (binaryOutput.textContent !== 'Upload an image and click "Convert to C Array"') {
+                    convertImageToCArray();
+                }
+            }
+            
+            function copyToClipboard() {
+                if (binaryOutput.textContent === 'Upload an image and click "Convert to C Array"') {
+                    alert('Please convert an image first');
+                    return;
+                }
+                
+                const textArea = document.createElement('textarea');
+                textArea.value = binaryOutput.textContent;
+                document.body.appendChild(textArea);
+                textArea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textArea);
+                
+                // Show confirmation
+                const originalText = copyBtn.textContent;
+                copyBtn.textContent = 'Copied!';
+                setTimeout(() => {
+                    copyBtn.textContent = originalText;
+                }, 2000);
+            }
+            
+            function downloadHeaderFile() {
+                if (binaryOutput.textContent === 'Upload an image and click "Convert to C Array"') {
+                    alert('Please convert an image first');
+                    return;
+                }
+                
+                const arrayName = arrayNameInput.value || 'oled_bitmap';
+                const blob = new Blob([binaryOutput.textContent], { type: 'text/plain' });
+                const url = URL.createObjectURL(blob);
+                
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `${arrayName}.h`;
+                document.body.appendChild(a);
+                a.click();
+                
+                // Clean up
+                setTimeout(() => {
+                    document.body.removeChild(a);
+                    URL.revokeObjectURL(url);
+                }, 100);
+            }
+            
+            // Initialize
+            updateDimensionInfo();
+        });
+    </script>
+</body>
+</html>

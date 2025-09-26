@@ -1,0 +1,14 @@
+Removed Pin From Net: NetName=3V3 Pin=C29-2
+Removed Pin From Net: NetName=3V3 Pin=C30-2
+Removed Pin From Net: NetName=3V3 Pin=IC4-5
+Removed Pin From Net: NetName=3V3 Pin=IC5-5
+Removed Pin From Net: NetName=3V3 Pin=IC5-6
+Removed Pin From Net: NetName=3V3 Pin=IC5-7
+Added Pin To Net: NetName=+3V3 Pin=C29-2
+Added Pin To Net: NetName=+3V3 Pin=C30-2
+Added Pin To Net: NetName=+3V3 Pin=IC4-5
+Added Pin To Net: NetName=GND Pin=IC5-2
+Added Pin To Net: NetName=+3V3 Pin=IC5-5
+Added Pin To Net: NetName=+3V3 Pin=IC5-6
+Added Pin To Net: NetName=+3V3 Pin=IC5-7
+Added Pin To Net: NetName=GND Pin=IC5-25

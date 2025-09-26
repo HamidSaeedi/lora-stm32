@@ -1,0 +1,22 @@
+Removed Member From Class: ClassName=USB Member=C22
+Removed Member From Class: ClassName=USB Member=C23
+Removed Member From Class: ClassName=MCU Member=J3
+Removed Member From Class: ClassName=RF Member=J3
+Removed Member From Class: ClassName=MCU Member=LD2
+Removed Member From Class: ClassName=MCU Member=R7
+Removed Member From Class: ClassName=MCU Member=R8
+Change Component Designator: OldDesignator=+1 NewDesignator=+3V3
+Change Component Designator: OldDesignator=+2 NewDesignator=+5V
+Change Component Designator: OldDesignator=+BAT1 NewDesignator=+BAT
+Change Net Name : Old Net Name=Net+1_2 New Net Name=Net+3V3_2
+Change Net Name : Old Net Name=Net+2_2 New Net Name=Net+5V_2
+Change Net Name : Old Net Name=Net+BAT1_2 New Net Name=Net+BAT_2
+Added Member To Class: ClassName=Designator Member=Component C21 10uF
+Added Member To Class: ClassName=USB Member=Component C25 4,7uF
+Added Member To Class: ClassName=USB Member=Component C26 100nF
+Added Member To Class: ClassName=MCU Member=Component J1 Female Header dual 2
+Added Member To Class: ClassName=RF Member=Component J2 SMA
+Added Member To Class: ClassName=MCU Member=Component LD1 Green
+Added Member To Class: ClassName=MCU Member=Component R2 10K
+Added Member To Class: ClassName=MCU Member=Component R3 10K
+Added Member To Class: ClassName=MCU Member=Component R4 330

@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=LCD_SDA Pin=R25-2
+Removed Pin From Net: NetName=LCD_SCL Pin=R27-2
+Added Pin To Net: NetName=LCD_SCL Pin=IC1-58
+Added Pin To Net: NetName=LCD_SDA Pin=IC1-59

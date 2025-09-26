@@ -1,0 +1,85 @@
+Net Status Report
+Filename     : B:\MyProject\Me\lora\lora_hardware\lora\loara.PcbDoc
+Date         : 8/15/2025
+Time         : 12:50:03 PM
+Time Elapsed : 00:00:00
+
+Nets, Layer, Length
+    +3V3, Signal Layers Only, 0mm
+    +5V, Signal Layers Only, 0mm
+    +BAT, Signal Layers Only, 0mm
+    A, Signal Layers Only, 67.4578mm
+    B, Signal Layers Only, 65.2958mm
+    BOOT0, Signal Layers Only, 3.313mm
+    C, Signal Layers Only, 63.2782mm
+    C1, Signal Layers Only, 84.2607mm
+    C2, Signal Layers Only, 90.9894mm
+    C3, Signal Layers Only, 99.6754mm
+    C4, Signal Layers Only, 104.2159mm
+    D, Signal Layers Only, 60.6942mm
+    DA_AND, Signal Layers Only, 43.1805mm
+    DA_IC, Signal Layers Only, 48.3972mm
+    D_N, Signal Layers Only, 36.369mm
+    D_P, Signal Layers Only, 33.1206mm
+    GND, Signal Layers Only, 0mm
+    IO1, Signal Layers Only, 43.0019mm
+    K1, Signal Layers Only, 114.9816mm
+    K2, Signal Layers Only, 100.9015mm
+    K3, Signal Layers Only, 92.6089mm
+    K4, Signal Layers Only, 126.5796mm
+    LCD_SCL, Signal Layers Only, 26.5861mm
+    LCD_SDA, Signal Layers Only, 29.5848mm
+    MISO, Signal Layers Only, 29.1733mm
+    MOSI, Signal Layers Only, 27.142mm
+    NRST, Signal Layers Only, 50.8088mm
+    NSS, Signal Layers Only, 31.2303mm
+    NetB10_1, Signal Layers Only, 7.0385mm
+    NetB11_1, Signal Layers Only, 7.0385mm
+    NetB12_1, Signal Layers Only, 6.8703mm
+    NetB13_1, Signal Layers Only, 7.0385mm
+    NetB14_1, Signal Layers Only, 7.0969mm
+    NetB15_1, Signal Layers Only, 6.9333mm
+    NetB16_1, Signal Layers Only, 6.7229mm
+    NetB1_1, Signal Layers Only, 10.4881mm
+    NetB2_1, Signal Layers Only, 7.3073mm
+    NetB3_1, Signal Layers Only, 7.0385mm
+    NetB4_1, Signal Layers Only, 7.0385mm
+    NetB5_1, Signal Layers Only, 9.7176mm
+    NetB6_1, Signal Layers Only, 7.3073mm
+    NetB7_1, Signal Layers Only, 7.3541mm
+    NetB8_1, Signal Layers Only, 7.2489mm
+    NetB9_1, Signal Layers Only, 10.3752mm
+    NetC10_2, Signal Layers Only, 4.4485mm
+    NetC12_2, Signal Layers Only, 2.0465mm
+    NetC26_2, Signal Layers Only, 2.2142mm
+    NetC27_2, Signal Layers Only, 2.331mm
+    NetC28_2, Signal Layers Only, 1.9099mm
+    NetC2_2, Signal Layers Only, 11.4027mm
+    NetC5_2, Signal Layers Only, 10.6788mm
+    NetC6_1, Signal Layers Only, 4.01mm
+    NetC7_2, Signal Layers Only, 17.5525mm
+    NetC8_2, Signal Layers Only, 17.976mm
+    NetIC2_13, Signal Layers Only, 5.2105mm
+    NetIC3_3, Signal Layers Only, 0.65mm
+    NetIC3_6, Signal Layers Only, 5.876mm
+    NetIC5_8, Signal Layers Only, 3.6682mm
+    NetIC5_9, Signal Layers Only, 1.6623mm
+    NetJ1_1, Signal Layers Only, 7.1309mm
+    NetJ2_2, Signal Layers Only, 1.733mm
+    NetJ2_6, Signal Layers Only, 5.1743mm
+    NetJ2_7, Signal Layers Only, 7.3912mm
+    NetL2_1, Signal Layers Only, 3.1951mm
+    NetL2_2, Signal Layers Only, 3.297mm
+    NetLD1_1, Signal Layers Only, 8.7887mm
+    NetLD2_1, Signal Layers Only, 13.0497mm
+    NetR10_1, Signal Layers Only, 5.1949mm
+    NetR11_1, Signal Layers Only, 1.946mm
+    NetR9_2, Signal Layers Only, 3.7509mm
+    RF_SCK, Signal Layers Only, 32.0124mm
+    SWCLK, Signal Layers Only, 27.8778mm
+    SWDIO, Signal Layers Only, 26.8948mm
+    UART2_RX, Signal Layers Only, 70.0707mm
+    UART2_TX, Signal Layers Only, 71.4973mm
+    USB_FS_N, Signal Layers Only, 5.6995mm
+    USB_FS_P, Signal Layers Only, 6.1204mm
+count : 77

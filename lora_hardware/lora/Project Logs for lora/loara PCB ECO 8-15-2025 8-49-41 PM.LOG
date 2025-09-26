@@ -1,0 +1,72 @@
+Added Component: Designator=CM(CAPC2012X135N)
+Add component (AddParameter): Name = "Author"; Value = "CERN DEM JLC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Type"; Value = "Standard"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "CreateDate"; Value = "12/3/2007"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HelpURL"; Value = "\\cern.ch\dfs\Applications\Altium\Datasheets\CC0805_NP0_PHYCOMP.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "12/3/2007"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "GENERIC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer1 ComponentHeight"; Value = "1.35mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer1 Example"; Value = "PHYCOMP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer1 Part Number"; Value = "223886114128"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "CC0805_1.2PF_50V_0.25PF_NP0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounted"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Description"; Value = "SMD Multilayer Chip Ceramic Capacitor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "CC0805_1.2PF_50V_0.25PF_NP0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pin Count"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Sense"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SMD"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Socket"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "Not Recommended"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TC"; Value = "C0G/NP0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±0.25pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage"; Value = "50V"; VariantName = "[No Variations]"
+Added Component: Designator=M(SOIC127P790X216-8N)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "W25Q64JVSSIQ TR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/w25q64jvssiqtr/winbond-electronics?utm_currency=USD&region=nac"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "http://www.winbond.com/resource-files/w25q64jv%20spi%20revg%2012142016.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "2.16mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Winbond"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "W25Q64JVSSIQ TR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "454-W25Q64JVSSIQTR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Winbond/W25Q64JVSSIQ-TR?qs=qSfuJ%252Bfl%2Fd6FZTXsjBFnrA%3D%3D"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+3V3 Pin=CM-1
+Added Pin To Net: NetName=GND Pin=CM-2
+Added Pin To Net: NetName=+3V3 Pin=M-3
+Added Pin To Net: NetName=GND Pin=M-4
+Added Pin To Net: NetName=+3V3 Pin=M-7
+Added Pin To Net: NetName=+3V3 Pin=M-8
+Added Pin To Net: NetName=M_CS Pin=IC1-20
+Added Pin To Net: NetName=M_CS Pin=M-1
+Added Net: Name=M_CS
+Added Pin To Net: NetName=M_MISO Pin=IC1-22
+Added Pin To Net: NetName=M_MISO Pin=M-2
+Added Net: Name=M_MISO
+Added Pin To Net: NetName=M_MOSI Pin=IC1-23
+Added Pin To Net: NetName=M_MOSI Pin=M-5
+Added Net: Name=M_MOSI
+Added Pin To Net: NetName=M_SCK Pin=IC1-21
+Added Pin To Net: NetName=M_SCK Pin=M-6
+Added Net: Name=M_SCK
+Add Class Member: Failed to add class member : Component B1 Push Button
+Add Class Member: Failed to add class member : Component B2 Push Button
+Add Class Member: Failed to add class member : Component B3 Push Button
+Add Class Member: Failed to add class member : Component B4 Push Button
+Add Class Member: Failed to add class member : Component B5 Push Button
+Add Class Member: Failed to add class member : Component B6 Push Button
+Add Class Member: Failed to add class member : Component B7 Push Button
+Add Class Member: Failed to add class member : Component B8 Push Button
+Add Class Member: Failed to add class member : Component B9 Push Button
+Add Class Member: Failed to add class member : Component B10 Push Button
+Add Class Member: Failed to add class member : Component B11 Push Button
+Add Class Member: Failed to add class member : Component B12 Push Button
+Add Class Member: Failed to add class member : Component B13 Push Button
+Add Class Member: Failed to add class member : Component B14 Push Button
+Add Class Member: Failed to add class member : Component B15 Push Button
+Add Class Member: Failed to add class member : Component B16 Push Button
+Added Member To Class: ClassName=MCU Member=Component CM 100nF
+Add Class Member: Failed to add class member : Component LD2 Red
+Add Class Member: Failed to add class member : Component LD3 Green
+Added Member To Class: ClassName=MCU Member=Component M W25Q64JVSSIQ_TR
+Add Class Member: Failed to add class member : Component NRST1 Push Button

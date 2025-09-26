@@ -1,0 +1,37 @@
+Removed Pin From Net: NetName=+BAT Pin=BAT1-1
+Removed Pin From Net: NetName=GND Pin=BAT1-2
+Change Component Footprint: Designator=BAT1 Old Footprint=JST_B2B-XH-A(LF)(SN) New Footprint=BAT_1048P
+Change Component Comment : Designator=BAT1 Old Comment=Header 2 New Comment=1048P
+Change Component Designator: OldDesignator=# NewDesignator=B15
+Change Component Designator: OldDesignator=* NewDesignator=B13
+Change Component Designator: OldDesignator=0 NewDesignator=B14
+Change Component Designator: OldDesignator=1 NewDesignator=B1
+Change Component Designator: OldDesignator=2 NewDesignator=B2
+Change Component Designator: OldDesignator=3 NewDesignator=B3
+Change Component Designator: OldDesignator=4 NewDesignator=B5
+Change Component Designator: OldDesignator=5 NewDesignator=B6
+Change Component Designator: OldDesignator=6 NewDesignator=B7
+Change Component Designator: OldDesignator=7 NewDesignator=B9
+Change Component Designator: OldDesignator=8 NewDesignator=B10
+Change Component Designator: OldDesignator=9 NewDesignator=B11
+Change Component Designator: OldDesignator=CHR NewDesignator=LD2
+Change Component Designator: OldDesignator=DOWN NewDesignator=B8
+Change Component Designator: OldDesignator=LEFT NewDesignator=B16
+Change Component Designator: OldDesignator=NRST NewDesignator=NRST1
+Change Component Designator: OldDesignator=RIGHT NewDesignator=B12
+Change Component Designator: OldDesignator=STNB NewDesignator=LD3
+Change Component Designator: OldDesignator=UP NewDesignator=B4
+Change component parameters: Designator = "BAT1" ("BAT1"); Footprint = "JST_B2B-XH-A(LF)(SN)"; UniqueID = "\EBCOFJYX\TBKHSDEA" ("\EBCOFJYX\TBKHSDEA")
+Change component parameters (AddParameter): Name = "Availability"; Value = "In Stock"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/1048P/Keystone+Electronics/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Keystone Electronics"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "1048P"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Purchase-URL"; Value = "https://pricing.snapeda.com/search/part/1048P/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/1048P/Keystone+Electronics/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=BAT1-N1
+Added Pin To Net: NetName=GND Pin=BAT1-N2
+Added Pin To Net: NetName=+BAT Pin=BAT1-P1
+Added Pin To Net: NetName=+BAT Pin=BAT1-P2

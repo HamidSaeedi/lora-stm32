@@ -1,0 +1,61 @@
+Removed Pin From Net: NetName=GND Pin=C15-1
+Removed Pin From Net: NetName=GND Pin=C16-1
+Removed Pin From Net: NetName=GND Pin=C17-1
+Removed Pin From Net: NetName=GND Pin=C18-1
+Removed Pin From Net: NetName=GND Pin=C19-1
+Removed Pin From Net: NetName=GND Pin=C20-1
+Removed Pin From Net: NetName=GND Pin=C21-1
+Removed Pin From Net: NetName=GND Pin=C22-1
+Removed Pin From Net: NetName=+3V3 Pin=C22-2
+Removed Pin From Net: NetName=GND Pin=C23-1
+Removed Pin From Net: NetName=GND Pin=C24-1
+Removed Pin From Net: NetName=GND Pin=J1-2
+Removed Pin From Net: NetName=GND Pin=J1-2
+Removed Pin From Net: NetName=GND Pin=J1-2
+Removed Pin From Net: NetName=GND Pin=J1-2
+Removed Pin From Net: NetName=GND Pin=J1-2
+Removed Pin From Net: NetName=GND Pin=J1-2
+Removed Pin From Net: NetName=GND Pin=J1-2
+Removed Pin From Net: NetName=GND Pin=J1-2
+Removed Pin From Net: NetName=GND Pin=J1-2
+Removed Pin From Net: NetName=GND Pin=J1-2
+Removed Pin From Net: NetName=GND Pin=J1-2
+Removed Pin From Net: NetName=GND Pin=J1-2
+Removed Pin From Net: NetName=GND Pin=J2-1
+Removed Pin From Net: NetName=GND Pin=J2-3
+Removed Pin From Net: NetName=GND Pin=J2-9
+Removed Pin From Net: NetName=GND Pin=R6-1
+Removed Pin From Net: NetName=+3V3 Pin=R7-1
+Removed Pin From Net: NetName=GND Pin=R10-2
+Removed Pin From Net: NetName=GND Pin=R13-1
+Removed Pin From Net: NetName=GND Pin=U1-2
+Removed Pin From Net: NetName=GND Pin=U1-9
+Removed Pin From Net: NetName=GND Pin=U1-16
+Removed Pin From Net: NetName=GND Pin=U2-G
+Removed Pin From Net: NetName=+3V3 Pin=U3-1
+Removed Pin From Net: NetName=GND Pin=U3-7
+Added Pin To Net: NetName=R1 Pin=IC1-8
+Added Pin To Net: NetName=R2 Pin=IC1-9
+Added Pin To Net: NetName=R3 Pin=IC1-10
+Added Pin To Net: NetName=R4 Pin=IC1-11
+Added Pin To Net: NetName=C1 Pin=IC1-24
+Added Pin To Net: NetName=C2 Pin=IC1-25
+Added Pin To Net: NetName=C3 Pin=IC1-37
+Added Pin To Net: NetName=C4 Pin=IC1-38
+Added Pin To Net: NetName=A Pin=IC1-39
+Added Pin To Net: NetName=B Pin=IC1-40
+Added Pin To Net: NetName=C Pin=IC1-41
+Added Pin To Net: NetName=D Pin=IC1-42
+Change Net Name : Old Net Name=R1 New Net Name=K1
+Change Net Name : Old Net Name=R2 New Net Name=K2
+Change Net Name : Old Net Name=R3 New Net Name=K3
+Change Net Name : Old Net Name=R4 New Net Name=K4
+Added Pin To Net: NetName=DA_AND Pin=IC1-43
+Added Pin To Net: NetName=DA_AND Pin=IC3-8
+Added Net: Name=DA_AND
+Added Pin To Net: NetName=DA_IC Pin=IC2-12
+Added Net: Name=DA_IC
+Change Class Name : Old Net Name=KeyPad New Net Name=k
+Added Member To Class: ClassName=k Member=Component R14 10k
+Added Member To Class: ClassName=k Member=Component R15 10k
+Added Member To Class: ClassName=k Member=Component R16 10k

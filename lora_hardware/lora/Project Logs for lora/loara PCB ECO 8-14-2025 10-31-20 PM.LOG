@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=A Pin=R16-1
+Removed Pin From Net: NetName=GPIO1 Pin=R16-2
+Removed Member From Class: ClassName=Interconnect Member=R16
+Added Pin To Net: NetName=A Pin=SW2-1
+Added Pin To Net: NetName=A Pin=SW2-1
+Added Pin To Net: NetName=GPIO1 Pin=SW2-2
+Added Pin To Net: NetName=GPIO1 Pin=SW2-2
